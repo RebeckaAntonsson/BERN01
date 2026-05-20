@@ -1,0 +1,10 @@
+# File types to ignore
+*.csv
+*.txt
+*.pkl
+*.dat
+*.zip
+
+# But keep readme and requirements files
+!Readme.txt
+!requirements.txt
